@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторная №12 – Вариант 2 (Bootstrap 3) с картинками</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        body {
+            background: #e9ecef;
+            padding: 30px 15px;
+        }
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 20px 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        /* общие стили блоков */
+        .block {
+            border: 2px solid #2c3e50;
+            border-radius: 10px;
+            padding: 20px 10px;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            min-height: 220px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .block img {
+            max-width: 80px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+        }
+        .b1 { background: #ffb3ba; }
+        .b2 { background: #bae1ff; }
+        .b3 { background: #baffc9; }
+        .b4 { background: #ffffba; }
+        .b5 { background: #ffd6a5; }
+        .b6 { background: #cdb4db; }
+        .b7 { background: #a0c4ff; }
+        .b8 { background: #9bf6ff; }
+
+        .row {
+            margin-top: 15px;
+        }
+        h2 {
+            text-align: center;
+            margin: 10px 0 25px;
+            color: #1e466e;
+            border-bottom: 2px dashed #ccc;
+            padding-bottom: 10px;
+        }
+        @media (max-width: 767px) {
+            .block {
+                padding: 15px 5px;
+                font-size: 1rem;
+                min-height: 180px;
+            }
+            .block img {
+                max-width: 60px;
+            }
+            body {
+                padding: 15px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Вариант 2</h2>
+    
+    <div class="row">
+        <div class="col-sm-12 hidden-xs">
+            <div class="block b1">
+                <img src="pic1.png" alt="pic1">
+                 Блок 1 (первый ряд)
+            </div>
+        </div>
+        <div class="col-xs-12 visible-xs-block">
+            <div class="block b8">
+                <img src="pic8.png" alt="pic8">
+                 Блок 8 (из четвёртого ряда)
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4 col-sm-4 col-xs-12">
+            <div class="block b2">
+                <img src="pic2.png" alt="pic2">
+                 Блок 2
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-4 col-xs-12">
+            <div class="block b3">
+                <img src="pic3.png" alt="pic3">
+                 Блок 3
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-4 col-xs-12">
+            <div class="block b4">
+                <img src="pic4.png" alt="pic4">
+                 Блок 4
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 col-sm-6 col-xs-12">
+            <div class="block b5">
+                <img src="pic5.png" alt="pic5">
+                Блок 5 (половина)
+            </div>
+        </div>
+        <div class="col-md-3 hidden-sm col-xs-12">
+            <div class="block b6">
+                <img src="pic6.png" alt="pic6">
+                 Блок 6 (исчезает на sm)
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6 col-xs-12">
+            <div class="block b7">
+                <img src="pic7.png" alt="pic7">
+                Блок 7
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-sm-12 hidden-xs">
+            <div class="block b8">
+                <img src="pic8.png" alt="pic8">
+                🔹 Блок 8 (четвёртый ряд)
+            </div>
+        </div>
+        <div class="col-xs-12 visible-xs-block">
+            <div class="block b1">
+                <img src="pic1.png" alt="pic1">
+                 Блок 1 (из первого ряда)
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>
